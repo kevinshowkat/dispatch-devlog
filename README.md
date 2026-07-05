@@ -6,7 +6,7 @@
 
 **A control plane for AI-assisted customer acquisition**, built for a client. Dispatch is a codename — the real name isn't mine to use. Their business; I build the software.
 
-> In production · revenue-generating · ~73k lines of TypeScript · 570 commits since April 2026
+> In production · revenue-generating · shipping continuously since April 2026
 
 One controlled workflow, not an agent swarm. LLM-powered steps run behind deterministic compliance rules, human approval gates, and suppression lists, with attribution from first touch to signed application. This repo is the engineering devlog; the app itself is private.
 
